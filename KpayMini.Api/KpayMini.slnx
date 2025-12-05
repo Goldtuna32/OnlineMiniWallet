@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../KpayMini.Database/KpayMini.Database.csproj" Id="9e0e9a58-b423-4f69-8225-bf115af7be16" />
+  <Project Path="../KpayMini.Domain/KpayMini.Domain.csproj" Id="be39e218-c900-42e8-92a9-aebe00d675d5" />
+  <Project Path="KpayMini.Api.csproj" />
+</Solution>
